@@ -6,8 +6,7 @@ class Question(models.Model):
     pub_date=models.DateTimeField('date has been published')
 
     def __str__(self):
-        return self.question_text
-    
+        return self.question_text  
 
 class Choice(models.Model):
     question=models.ForeignKey(Question,on_delete=models.CASCADE)

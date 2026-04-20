@@ -8,6 +8,9 @@ class ChoiceInline(admin.TabularInline):
 class QuestionAdmin(admin.ModelAdmin):
     fieldsets=[(None,{'fields':['question_text']}),('Publication Date',{'fields':['pub_date'],'classes':['collapse']}),]
     inlines=[ChoiceInline]
-# Register your models here.
+   
 
+admin.site.site_header = "The Poll App"
+admin.site.site_title = "Voting Admin Area"
+admin.site.index_title = "welcome to our voting admin area"
 admin.site.register(Question,QuestionAdmin)
